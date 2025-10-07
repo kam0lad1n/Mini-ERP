@@ -1,0 +1,1 @@
+{'Report2': "Best-sales product: ('Tablet', 49)", 'Report1': 'Total amount:11000', 'Report4': "Best-sales product: [('Laptop', 6000), ('Tablet', 4000), ('Toy', 1000)]"}

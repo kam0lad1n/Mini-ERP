@@ -1,0 +1,1 @@
+{'Laptop': {'stock': 3, 'price': '1000'}, 'Toy': {'stock': 45, 'price': '1000'}, 'Tablet': {'stock': 7, 'price': '1000'}}

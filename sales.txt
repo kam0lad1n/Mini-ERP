@@ -1,0 +1,1 @@
+{'Tablet': {'stock': 49, 'total_price': 4000}, 'Toy': {'stock': 45, 'total_price': '1000'}, 'Laptop': {'stock': 6, 'total_price': 6000}}
