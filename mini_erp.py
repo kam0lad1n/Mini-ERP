@@ -1,3 +1,5 @@
+#MINI ERP TIZIMI BY https://t.me/@j_kamoladdin
+
 def manage_products():
     # global products
     f = open("inventory.txt", "r")
@@ -23,15 +25,6 @@ def manage_products():
     3. Ombordagi mahsulotlarni yangilash
     0.Back""")
 
-        # for product in products:
-        #     print(product)
-        #     if int(products[product]["stock"]) < 5:
-        #         less_products[product] = product["stock"]
-        #         print(less_products)
-        #         print(product["stock"])
-        # f = open("less_products.txt", "w")
-        # f.write(str(less_products))
-        # f.close()
         choise = int(input("Choose a submenu: "))
         if choise == 1:
             print(f"Product:\n{products}")
